@@ -1826,6 +1826,56 @@ datasets:
     added_to_catalog: "2026-11-11"
     last_verified: "2026-11-11"
 
+  - id: kazakh-stem-mcq-2000
+    name: Kazakh STEM MCQ 2000
+    released: "2026-11"
+    authors:
+      - name: Sanim
+        url: https://huggingface.co/Sanim09
+    organization: []
+    description: Multiple-choice benchmark of 2,000 original Kazakh questions for school STEM subjects (math, physics, chemistry, biology, informatics; grades 7–11) with five options and answer keys.
+    section: Text, NLP, and LLM
+    tasks: [Multiple-choice QA, Math reasoning]
+    languages: [kk]
+    scale: {value: "2,000 questions", unit: questions, scope: null}
+    storage: {value: 0.3, unit: MB, scope: JSONL}
+    access: open
+    license: CC-BY-4.0
+    kind: original
+    origin: [native, human-annotated]
+    links:
+      dataset: https://huggingface.co/datasets/Sanim09/kazakh-stem-mcq-2000
+    paper: null
+    derivative_of: null
+    added_to_catalog: "2026-11-16"
+    last_verified: "2026-11-16"
+
+  - id: itfest2026-kazakh-legal-rag
+    name: IT Fest 2026 — Kazakh Legal RAG
+    released: "2026-11"
+    authors:
+      - name: Big Data & Blockchain Center, Astana IT University
+        url: https://astanait.edu.kz
+    organization:
+      - name: Astana IT University
+        url: https://astanait.edu.kz
+    description: Kazakh legal retrieval dataset prepared for IT Fest 2026, comprising a corpus of 12,277 articles from 41 regulatory legal acts (Adilet system) paired with development questions and BM25 evaluation tools.
+    section: Text, NLP, and LLM
+    tasks: [Retrieval / RAG, Legal QA]
+    languages: [kk]
+    scale: {value: "12,277 articles; dev questions", unit: mixed, scope: null}
+    storage: {value: 49.7, unit: MB, scope: JSONL}
+    access: open
+    license: CC-BY-4.0
+    kind: original
+    origin: [native, human-annotated]
+    links:
+      dataset: https://huggingface.co/datasets/bigdata-blockchain-center/itfest2026-kazakh-legal-rag
+    paper: null
+    derivative_of: null
+    added_to_catalog: "2026-11-16"
+    last_verified: "2026-11-16"
+
   # ---------------------------------------------------------------------
   # Speech and audio
   # ---------------------------------------------------------------------

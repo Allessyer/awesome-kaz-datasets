@@ -5,6 +5,17 @@ catalog overhaul predate `data/datasets.yaml` and the generator pipeline;
 they're reconstructed from the git history for context, not from a
 contemporaneous changelog.
 
+## 2026-11-16 — Mid-November additions & dynamic badge update
+
+### Added
+
+- Added **Kazakh STEM MCQ 2000** (`kazakh-stem-mcq-2000`): benchmark of 2,000 original Kazakh questions for school STEM subjects (grades 7–11) with five options and answer keys by Sanim.
+- Added **IT Fest 2026 — Kazakh Legal RAG** (`itfest2026-kazakh-legal-rag`): legal retrieval benchmark and corpus of 12,277 articles from 41 Kazakhstani regulatory legal acts (Adilet system) by Astana IT University.
+
+### Changed
+
+- Updated `scripts/generate_readme.py` to dynamically reflect the latest catalog verification date in the "Last verified" badge.
+
 ## 2026-11-11 — Community contributions & November 2026 catalog update
 
 ### Added
