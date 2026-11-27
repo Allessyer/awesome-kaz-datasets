@@ -1876,6 +1876,153 @@ datasets:
     added_to_catalog: "2026-11-16"
     last_verified: "2026-11-16"
 
+  - id: adiletcodex
+    name: AdiletCodex
+    released: "2026-10"
+    authors:
+      - name: B. Mukhsimbayev
+      - name: A. Pak
+      - name: A. Kuralbayev
+    organization: []
+    description: Article-level, trilingual (Kazakh, Russian, English) full-text corpus of Kazakhstan's in-force legal codes and substantive laws parsed from adilet.zan.kz (24 codes and 319 laws, 1991–2026).
+    section: Text, NLP, and LLM
+    tasks: [Retrieval / RAG, Legal QA]
+    languages: [kk, ru, en]
+    scale: {value: "65,807 articles", unit: articles, scope: "22,098 kk / 22,112 ru / 21,597 en across 343 legal documents"}
+    storage: {value: 88.7, unit: MB, scope: "JSONL/CSV gzipped"}
+    access: open
+    license: CC-BY-4.0
+    kind: original
+    origin: [native]
+    links:
+      dataset: https://huggingface.co/datasets/PhysShell/adiletcodex
+      doi: https://doi.org/10.5281/zenodo.22812625
+    paper: null
+    derivative_of: null
+    added_to_catalog: "2026-11-26"
+    last_verified: "2026-11-26"
+    notes: "Zenodo v1.0/v2.0 published 2026-10-09; mirrored to Hugging Face on 2026-11-09."
+
+  - id: eaeu-guardrail-bench-v0
+    name: EAEU Guardrail Bench v0
+    released: "2026-11"
+    authors:
+      - name: diaslmb
+        url: https://huggingface.co/diaslmb
+    organization: []
+    description: Bilingual Kazakh-Russian (with English probes and code-switching) safety and guardrail benchmark of 1,000 jurisdiction-tagged user messages across 34 controlled risk topics and three severity levels.
+    section: Text, NLP, and LLM
+    tasks: [Safety evaluation, Text classification]
+    languages: [kk, ru, en]
+    scale: {value: "1,000 messages", unit: messages, scope: "319 kk, 176 kk-ru, 428 ru, 77 en"}
+    storage: {value: 26.2, unit: MB, scope: JSONL}
+    access: open
+    license: CC-BY-4.0
+    kind: benchmark
+    origin: [synthetic]
+    links:
+      dataset: https://huggingface.co/datasets/diaslmb/eaeu-guardrail-bench-v0
+    paper: null
+    derivative_of: null
+    added_to_catalog: "2026-11-26"
+    last_verified: "2026-11-26"
+
+  - id: darmm-kk-retrieval-pairs
+    name: Darmm Kazakh Retrieval Pairs
+    released: "2026-09"
+    authors:
+      - name: Rakhat Zhumabek
+    organization: []
+    description: Kazakh dense retrieval training corpus (372,935 anchor-positive pairs) paired with three held-out evaluation splits covering monolingual Kazakh retrieval and cross-lingual kk-en and kk-ru alignment.
+    section: Text, NLP, and LLM
+    tasks: [Retrieval / RAG]
+    languages: [kk, ru, en]
+    scale: {value: "383,257 pairs", unit: pairs, scope: "372,935 train + 10,322 eval"}
+    storage: {value: 115.0, unit: MB, scope: Parquet}
+    access: open
+    license: "Not reported"
+    kind: original
+    origin: [mixed]
+    links:
+      dataset: https://huggingface.co/datasets/Darmm/darmm-kk-retrieval-pairs
+    paper: null
+    derivative_of: null
+    added_to_catalog: "2026-11-26"
+    last_verified: "2026-11-26"
+    notes: "Training and evaluation dataset used for Darmm/darmm-embed-kazakh-v2."
+
+  - id: til-gec-v2
+    name: Til-GEC-v2
+    released: "2026-08"
+    authors: []
+    organization:
+      - name: Til-Qazyna
+        url: https://tilqazyna.kz/
+    description: Gated second-generation Kazakh grammatical error correction (GEC) dataset by Til-Qazyna organized into raw, clean, and premium Parquet splits (1M–10M scale).
+    section: Text, NLP, and LLM
+    tasks: [Grammar correction]
+    languages: [kk]
+    scale: {value: null, unit: rows, scope: "HF size category 1M<n<10M"}
+    storage: {value: 506.6, unit: MB, scope: Parquet}
+    access: gated
+    license: Apache-2.0
+    kind: original
+    origin: [mixed]
+    links:
+      dataset: https://huggingface.co/datasets/TilQazyna/Til-GEC-v2
+    paper: null
+    derivative_of: null
+    added_to_catalog: "2026-11-26"
+    last_verified: "2026-11-26"
+
+  - id: til-parallel-kk
+    name: Til-Parallel-KK
+    released: "2026-08"
+    authors: []
+    organization:
+      - name: Til-Qazyna
+        url: https://tilqazyna.kz/
+    description: Gated Kazakh–Russian–English parallel machine-translation corpus by Til-Qazyna organized into raw, clean, and premium Parquet tiers (1M–10M scale).
+    section: Text, NLP, and LLM
+    tasks: [Machine translation]
+    languages: [kk, ru, en]
+    scale: {value: null, unit: rows, scope: "HF size category 1M<n<10M"}
+    storage: {value: 292.8, unit: MB, scope: Parquet}
+    access: gated
+    license: Apache-2.0
+    kind: original
+    origin: [mixed]
+    links:
+      dataset: https://huggingface.co/datasets/TilQazyna/Til-Parallel-KK
+    paper: null
+    derivative_of: null
+    added_to_catalog: "2026-11-26"
+    last_verified: "2026-11-26"
+
+  - id: anadil-kazakh-wordlist
+    name: Anadil Kazakh Wordlist
+    released: "2026-10"
+    authors: []
+    organization:
+      - name: Anadil.org
+        url: https://anadil.org/
+    description: Bilingual Kazakh lexical wordlists pairing Kazakh entries with Turkish (65,297 pairs) and English (51,863 pairs) equivalents for translation and terminology lookup.
+    section: Text, NLP, and LLM
+    tasks: [Lexicon / terminology, Machine translation]
+    languages: [kk, tr, en]
+    scale: {value: "117,160 pairs", unit: pairs, scope: "65,297 kaz-tur + 51,863 kaz-eng"}
+    storage: {value: 1.7, unit: MB, scope: CSV}
+    access: open
+    license: "Not reported"
+    kind: original
+    origin: [human-annotated]
+    links:
+      dataset: https://huggingface.co/datasets/Anadilorg/Anadil_Kazakh_Wordlist
+    paper: null
+    derivative_of: null
+    added_to_catalog: "2026-11-26"
+    last_verified: "2026-11-26"
+
   # ---------------------------------------------------------------------
   # Speech and audio
   # ---------------------------------------------------------------------
@@ -2497,6 +2644,31 @@ datasets:
     added_to_catalog: "2026-11-04"
     last_verified: "2026-11-04"
 
+  - id: tynda-synth-kk-ru
+    name: Tynda-Synth-kk-ru
+    released: "2026-11"
+    authors:
+      - name: Raushan Baisalova
+        url: https://huggingface.co/baisalovar
+    organization:
+      - name: University of Waterloo
+    description: Gated synthetic Kazakh-Russian code-switching speech dataset derived from Kazakh Speech Corpus 2 (KSC2) under CC-BY-NC-4.0 and Boson Higgs Audio 2 community terms.
+    section: Speech and audio
+    tasks: [Automatic speech recognition (ASR), Text-to-speech (TTS)]
+    languages: [kk, ru]
+    scale: {value: null, unit: utterances, scope: "HF size category 100K<n<1M"}
+    storage: {value: 61.05, unit: GB, scope: Parquet}
+    access: gated
+    license: CC-BY-NC-4.0
+    kind: derivative
+    origin: [synthetic]
+    links:
+      dataset: https://huggingface.co/datasets/baisalovar/Tynda-Synth-kk-ru
+    paper: null
+    derivative_of: ksc2
+    added_to_catalog: "2026-11-26"
+    last_verified: "2026-11-26"
+
   # ---------------------------------------------------------------------
   # Vision, OCR, and multimodal
   # ---------------------------------------------------------------------
@@ -2935,3 +3107,104 @@ datasets:
     paper: null
     added_to_catalog: "2026-08-21"
     last_verified: "2026-08-21"
+
+  - id: turkic-ocr-generated-data
+    name: Turkic OCR Generated Data
+    released: "2026-11"
+    authors:
+      - name: Anuar Suleimenov
+      - name: Zhalgasbek Bolatov
+      - name: Aidana Baglanova
+      - name: Anel Kadirbekova
+    organization:
+      - name: Nazarbayev University
+    description: Synthetic OCR corpus of 206,619 handwritten-style line crops, typed lines, clutter crops, and full document pages across nine Turkic languages (Cyrillic and Latin), including Kazakh.
+    section: Vision, OCR, and multimodal
+    tasks: [OCR, Handwriting recognition]
+    languages: [kk, ky, uz, tr, az, tt, ba, tk, sah]
+    scale: {value: "206,619 items", unit: images, scope: "hand 130,765; typed 64,928; clutter 6,851; pages 4,075"}
+    storage: {value: 5.06, unit: GB, scope: Parquet}
+    access: open
+    license: CC-BY-SA-4.0
+    kind: original
+    origin: [synthetic]
+    links:
+      dataset: https://huggingface.co/datasets/treoa/turkic-ocr-generated-data
+    paper: null
+    derivative_of: null
+    added_to_catalog: "2026-11-26"
+    last_verified: "2026-11-26"
+
+  - id: kz-real-doc-ocr-benchmark
+    name: Kazakh Real-Document OCR Benchmark
+    released: "2026-10"
+    authors:
+      - name: Omar Polat
+        url: https://huggingface.co/Omar-2002
+    organization: []
+    description: Test-only full-page OCR benchmark of 1,579 real Kazakh (and bilingual Russian/English) document images comprising 150 handwritten pages (notebooks, essays, notes) and 1,429 printed or digital documents.
+    section: Vision, OCR, and multimodal
+    tasks: [OCR, Handwriting recognition]
+    languages: [kk, ru]
+    scale: {value: "1,579 pages", unit: pages, scope: "150 handwritten + 1,429 non-handwritten"}
+    storage: {value: 439.7, unit: MB, scope: "Images + CSV"}
+    access: open
+    license: CC-BY-4.0
+    kind: benchmark
+    origin: [human-annotated]
+    links:
+      dataset: https://huggingface.co/datasets/Omar-2002/kz_benchmark_data
+    paper: null
+    derivative_of: null
+    added_to_catalog: "2026-11-26"
+    last_verified: "2026-11-26"
+    notes: "Annotations under CC-BY-4.0; web-collected page images shared for non-commercial research evaluation."
+
+  - id: kazakh-printed-ocr-dataset
+    name: Kazakh Printed OCR Dataset
+    released: "2026-05"
+    authors:
+      - name: Kamilya Nazarkhanova
+        url: https://huggingface.co/thekamilya
+    organization: []
+    description: Synthetic printed text-image dataset of 4,000 examples rendered from ISSAI KazPARC for training and evaluating Kazakh Cyrillic OCR models (used to train kazakh-trocr-fine-tuned).
+    section: Vision, OCR, and multimodal
+    tasks: [OCR]
+    languages: [kk]
+    scale: {value: "4,000 images", unit: images, scope: null}
+    storage: {value: 75.8, unit: MB, scope: Parquet}
+    access: open
+    license: Apache-2.0
+    kind: derivative
+    origin: [synthetic]
+    links:
+      dataset: https://huggingface.co/datasets/thekamilya/kazakh-printed-dataset
+    paper: null
+    derivative_of: kazparc
+    added_to_catalog: "2026-11-26"
+    last_verified: "2026-11-26"
+
+  - id: modality-project-combined-benchmarks
+    name: Modality Project Combined Benchmarks
+    released: "2026-11"
+    authors:
+      - name: ISSAI researchers
+    organization:
+      - name: ISSAI, Nazarbayev University
+        url: https://issai.nu.edu.kz/
+    description: Multimodal (text, image, and spoken narration/audio) parallel benchmark across English, Kazakh, Russian, and Kyrgyz combining 1,997 questions from CompMath-MCQ (1,527), PhysLogic (216), and AQuA-RAT (254).
+    section: Vision, OCR, and multimodal
+    tasks: [Multiple-choice QA, Visual QA, Audio question answering]
+    languages: [en, kk, ru, ky]
+    scale: {value: "1,997 questions", unit: questions, scope: "1,527 CompMath-MCQ + 216 PhysLogic + 254 AQuA-RAT"}
+    storage: {value: 46.27, unit: GB, scope: Parquet}
+    access: open
+    license: "Not reported"
+    kind: translation
+    origin: [synthetic]
+    links:
+      dataset: https://huggingface.co/datasets/ISSAI-data-contamination/Modality-Project-Combined-Benchmarks
+    paper: null
+    derivative_of: null
+    added_to_catalog: "2026-11-26"
+    last_verified: "2026-11-26"

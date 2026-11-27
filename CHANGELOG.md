@@ -5,6 +5,21 @@ catalog overhaul predate `data/datasets.yaml` and the generator pipeline;
 they're reconstructed from the git history for context, not from a
 contemporaneous changelog.
 
+## 2026-11-26 — Late-November 2026 catalog update pass
+
+### Added
+
+- Added **AdiletCodex** (`adiletcodex`): trilingual (`kk/ru/en`) article-level corpus of 65,807 statutory articles across 24 codes and 319 laws of Kazakhstan from adilet.zan.kz.
+- Added **EAEU Guardrail Bench v0** (`eaeu-guardrail-bench-v0`): bilingual Kazakh-Russian (`kk/ru/en`) safety and guardrail benchmark of 1,000 jurisdiction-tagged messages across 34 topics.
+- Added **Darmm Kazakh Retrieval Pairs** (`darmm-kk-retrieval-pairs`): 372,935 Kazakh retrieval training pairs plus three evaluation splits (`eval_retrieval`, `eval_xl_kken`, `eval_xl_kkru`).
+- Added **Til-GEC-v2** (`til-gec-v2`) and **Til-Parallel-KK** (`til-parallel-kk`): gated `1M–10M` scale Kazakh grammatical error correction and `kk–ru–en` parallel machine-translation corpora by Til-Qazyna.
+- Added **Anadil Kazakh Wordlist** (`anadil-kazakh-wordlist`): 117,160 bilingual Kazakh lexical pairs (`kaz-tur` and `kaz-eng`) by Anadil.org.
+- Added **Tynda-Synth-kk-ru** (`tynda-synth-kk-ru`): gated 61.05 GB synthetic Kazakh-Russian code-switching speech dataset derived from KSC2 by Raushan Baisalova.
+- Added **Turkic OCR Generated Data** (`turkic-ocr-generated-data`): 206,619 synthetic handwritten/typed line crops and document pages across nine Turkic languages including Kazakh by Nazarbayev University researchers.
+- Added **Kazakh Real-Document OCR Benchmark** (`kz-real-doc-ocr-benchmark`): 1,579 real Kazakh document pages (150 handwritten, 1,429 printed/digital) for full-page OCR evaluation by Omar Polat.
+- Added **Kazakh Printed OCR Dataset** (`kazakh-printed-ocr-dataset`): 4,000 synthetic printed Kazakh Cyrillic OCR samples derived from KazPARC by Kamilya Nazarkhanova.
+- Added **Modality Project Combined Benchmarks** (`modality-project-combined-benchmarks`): multimodal (text, image, audio) benchmark of 1,997 questions across `en/kk/ru/ky` by ISSAI.
+
 ## 2026-11-16 — Mid-November additions & dynamic badge update
 
 ### Added

@@ -60,6 +60,7 @@ TASK_ABBREV = {
     "Legal QA": "LQA",
     "Named entity recognition": "NER",
     "Text classification": "TC",
+    "Grammar correction": "GEC",
     "Sentiment classification": "SC",
     "Emotion / paralinguistic classification": "EPC",
     "Visual QA": "VQA",

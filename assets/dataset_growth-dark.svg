@@ -3,14 +3,14 @@
 <style>text{font-family:"Segoe UI",Inter,Arial,sans-serif;fill:#ffffff}.title{font-size:22px;font-weight:700}.sub{font-size:12px;fill:#c3c2b7}.muted{font-size:11px;fill:#898781}.axis{font-size:12px;fill:#898781}.grid{stroke:#2c2c2a;stroke-width:1}.legend{font-size:12px;fill:#c3c2b7}.endlabel{font-size:12px;font-weight:700}</style>
 <line x1="50" y1="290.0" x2="960" y2="290.0" class="grid"/>
 <text x="40" y="294.0" text-anchor="end" class="axis">0</text>
-<line x1="50" y1="226.75675675675674" x2="960" y2="226.75675675675674" class="grid"/>
-<text x="40" y="230.75675675675674" text-anchor="end" class="axis">18</text>
+<line x1="50" y1="225.0" x2="960" y2="225.0" class="grid"/>
+<text x="40" y="229.0" text-anchor="end" class="axis">20</text>
 <line x1="50" y1="160.0" x2="960" y2="160.0" class="grid"/>
-<text x="40" y="164.0" text-anchor="end" class="axis">37</text>
-<line x1="50" y1="93.24324324324323" x2="960" y2="93.24324324324323" class="grid"/>
-<text x="40" y="97.24324324324323" text-anchor="end" class="axis">56</text>
+<text x="40" y="164.0" text-anchor="end" class="axis">40</text>
+<line x1="50" y1="95.0" x2="960" y2="95.0" class="grid"/>
+<text x="40" y="99.0" text-anchor="end" class="axis">60</text>
 <line x1="50" y1="30.0" x2="960" y2="30.0" class="grid"/>
-<text x="40" y="34.0" text-anchor="end" class="axis">74</text>
+<text x="40" y="34.0" text-anchor="end" class="axis">80</text>
 <text x="50.0" y="312" text-anchor="middle" class="axis">2014</text>
 <text x="125.83333333333333" y="312" text-anchor="middle" class="axis">2015</text>
 <text x="201.66666666666666" y="312" text-anchor="middle" class="axis">2016</text>
@@ -24,13 +24,13 @@
 <text x="808.3333333333334" y="312" text-anchor="middle" class="axis">2024</text>
 <text x="884.1666666666666" y="312" text-anchor="middle" class="axis">2025</text>
 <text x="960.0" y="312" text-anchor="middle" class="axis">2026</text>
-<polyline points="50.0,286.4864864864865 125.83333333333333,282.97297297297297 201.66666666666666,282.97297297297297 277.5,282.97297297297297 353.3333333333333,282.97297297297297 429.1666666666667,279.4594594594595 505.0,268.9189189189189 580.8333333333334,265.4054054054054 656.6666666666666,261.8918918918919 732.5,247.83783783783784 808.3333333333334,198.64864864864865 884.1666666666666,152.972972972973 960.0,30.0" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="50.0,286.75 125.83333333333333,283.5 201.66666666666666,283.5 277.5,283.5 353.3333333333333,283.5 429.1666666666667,280.25 505.0,270.5 580.8333333333334,267.25 656.6666666666666,264.0 732.5,251.0 808.3333333333334,205.5 884.1666666666666,163.25 960.0,30.0" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="960.0" cy="30.0" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"/>
-<text x="970.0" y="34.0" class="endlabel" fill="#3987e5">Text/NLP (74)</text>
-<polyline points="50.0,290.0 125.83333333333333,290.0 201.66666666666666,290.0 277.5,290.0 353.3333333333333,290.0 429.1666666666667,290.0 505.0,286.4864864864865 580.8333333333334,282.97297297297297 656.6666666666666,275.94594594594594 732.5,268.9189189189189 808.3333333333334,258.3783783783784 884.1666666666666,247.83783783783784 960.0,202.16216216216216" fill="none" stroke="#d95926" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="960.0" cy="202.16216216216216" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"/>
-<text x="970.0" y="206.16216216216216" class="endlabel" fill="#d95926">Speech (25)</text>
-<polyline points="50.0,290.0 125.83333333333333,290.0 201.66666666666666,290.0 277.5,290.0 353.3333333333333,290.0 429.1666666666667,290.0 505.0,286.4864864864865 580.8333333333334,282.97297297297297 656.6666666666666,282.97297297297297 732.5,279.4594594594595 808.3333333333334,279.4594594594595 884.1666666666666,254.86486486486487 960.0,226.75675675675674" fill="none" stroke="#199e70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="960.0" cy="226.75675675675674" r="4" fill="#199e70" stroke="#1a1a19" stroke-width="2"/>
-<text x="970.0" y="230.75675675675674" class="endlabel" fill="#199e70">Vision (18)</text>
+<text x="970.0" y="34.0" class="endlabel" fill="#3987e5">Text/NLP (80)</text>
+<polyline points="50.0,290.0 125.83333333333333,290.0 201.66666666666666,290.0 277.5,290.0 353.3333333333333,290.0 429.1666666666667,290.0 505.0,286.75 580.8333333333334,283.5 656.6666666666666,277.0 732.5,270.5 808.3333333333334,260.75 884.1666666666666,251.0 960.0,205.5" fill="none" stroke="#d95926" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="960.0" cy="205.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"/>
+<text x="970.0" y="209.5" class="endlabel" fill="#d95926">Speech (26)</text>
+<polyline points="50.0,290.0 125.83333333333333,290.0 201.66666666666666,290.0 277.5,290.0 353.3333333333333,290.0 429.1666666666667,290.0 505.0,286.75 580.8333333333334,283.5 656.6666666666666,283.5 732.5,280.25 808.3333333333334,280.25 884.1666666666666,257.5 960.0,218.5" fill="none" stroke="#199e70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="960.0" cy="218.5" r="4" fill="#199e70" stroke="#1a1a19" stroke-width="2"/>
+<text x="970.0" y="222.5" class="endlabel" fill="#199e70">Vision (22)</text>
 </svg>
