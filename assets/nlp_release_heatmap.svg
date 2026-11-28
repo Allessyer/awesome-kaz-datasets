@@ -158,7 +158,7 @@
 <rect x="782" y="350" width="60" height="26" rx="5" fill="#f3f2ee" stroke="#e1e0d9" stroke-width="1"/>
 <text x="46" y="399.0" text-anchor="end" class="axis-strong">2025</text>
 <rect x="56" y="382" width="60" height="26" rx="5" fill="#9ecae1"/>
-<rect x="122" y="382" width="60" height="26" rx="5" fill="#c6dbef"/>
+<rect x="122" y="382" width="60" height="26" rx="5" fill="#f3f2ee" stroke="#e1e0d9" stroke-width="1"/>
 <rect x="188" y="382" width="60" height="26" rx="5" fill="#c6dbef"/>
 <rect x="254" y="382" width="60" height="26" rx="5" fill="#f3f2ee" stroke="#e1e0d9" stroke-width="1"/>
 <rect x="320" y="382" width="60" height="26" rx="5" fill="#c6dbef"/>

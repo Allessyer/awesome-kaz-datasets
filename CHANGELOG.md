@@ -5,6 +5,16 @@ catalog overhaul predate `data/datasets.yaml` and the generator pipeline;
 they're reconstructed from the git history for context, not from a
 contemporaneous changelog.
 
+## 2026-11-28 — Dataset licensing, OCR provenance and split counts
+
+- Moved Til-Books and KazEGA to the watchlist after their previous access routes could no longer be confirmed. Also moved Kazakh-IFT and KSC2 Structured pending clarification of conflicting licenses in the respective cards. [Kazakh-IFT metadata](https://huggingface.co/api/datasets/nurkhan5l/kazakh-ift/revision/16ad073f8dcf4d8e35d80822229005b64d7e1216) · [Kazakh-IFT card](https://huggingface.co/datasets/nurkhan5l/kazakh-ift) · [KSC2 Structured card](https://huggingface.co/datasets/InflexionLab/ISSAI-KSC2-Structured/blob/382822cb56cacf194288cb205306c4f4cb829fa1/README.md)
+- Verified anonymous access to a KazLawBench split and corrected gating for SozKZ Clean v3 and its kk-corpus-v1 derivative. The original FLORES-200 archive gives public access to 997 Kazakh dev and 1,012 devtest sentences. [FLORES archive](https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz)
+- Corrected the Kazakh Speech Commands record to distinguish the 3,623 recordings from the companion project's synthetic-speech training method. The Hub card labels the dataset MIT, and the companion repository uses Apache-2.0. [Data card](https://huggingface.co/datasets/issai/kazakh-speech-commands/blob/8efc3b804520cecdcc38e5bc935f0575c7c25517/README.md) · [Repository license](https://github.com/IS2AI/Kazakh-Speech-Commands-Dataset/blob/b725021248a14763b10070390b74941a952e1838/LICENSE)
+- Corrected KazMMLU's dataset license to CC BY-NC 4.0. The paper uses CC BY-NC-SA 4.0. [Dataset card](https://huggingface.co/datasets/MBZUAI/KazMMLU/blob/567b9e3fea223afc7d7ea98f7255c4c5b140f91a/README.md) · [Paper v2](https://arxiv.org/html/2502.12829v2)
+- Documented model-drafted transcriptions and the difference in human review between the handwritten and printed/digital subsets of the Kazakh Real-Document OCR Benchmark. The author specifies separate image and annotation terms. [Source and licensing](https://huggingface.co/datasets/Omar-2002/kz_benchmark_data/blob/3f48277f0f90d27e6360619d4b0e3aad50610c2b/README.md)
+- Corrected Darmm OCR v2 to 282,000 examples from its published splits and recorded that it contains all v1 images. Clarified the nested 25k, 50k and 100k views of TurkicOCR. [Darmm splits](https://datasets-server.huggingface.co/size?dataset=Darmm%2Fdarmm-ocr-kazakh-v2) · [TurkicOCR configurations](https://huggingface.co/datasets/alenisaw/turkicocr-cyrillic/blob/994897927b663ef1ca2afaf2ac8f1e013c6321d5/README.md#configs)
+- Recorded source-specific reuse terms for the Kazakh-Russian Child-Directed Language Corpus and the Modality Project Combined Benchmarks. The former reports approximately 1,655 Kazakh and 1,988 Russian documents. The latter combines machine translations and generated media. [Corpus card](https://huggingface.co/datasets/esimijoq/Kazakh-Russian-Child-Directed-Speech-Corpus/blob/274e41f90eabf25051bdee2c70e0b8b10babb27a/README.md) · [Benchmark card](https://huggingface.co/datasets/ISSAI-data-contamination/Modality-Project-Combined-Benchmarks/blob/0c636965508850ba9ed5b8e420fcccc4f35ffa78/README.md)
+
 ## 2026-11-26 — Late-November 2026 catalog update pass
 
 ### Added

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Regenerate the managed blocks of README.md from data/datasets.yaml.
+"""Generate the README tables and searchable CSV from data/datasets.yaml.
 
 Usage:
-    python scripts/generate_readme.py            # write README.md
-    python scripts/generate_readme.py --check     # exit 1 if README.md would change
+    python scripts/generate_readme.py            # write README.md and data/index.csv
+    python scripts/generate_readme.py --check     # check both generated files
 
 Only the content between "<!-- NAME:START -->" / "<!-- NAME:END -->" marker pairs is
 replaced. Everything else in an existing README.md (narrative text, headings without
@@ -12,7 +12,9 @@ default skeleton is used. If you edit DEFAULT_SKELETON itself, delete README.md
 before regenerating so the new skeleton text actually takes effect.
 """
 
+import csv
 import difflib
+import io
 import sys
 from pathlib import Path
 
@@ -21,6 +23,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "datasets.yaml"
 README = ROOT / "README.md"
+INDEX = DATA.with_name("index.csv")
 
 SECTIONS = ["Text, NLP, and LLM", "Speech and audio", "Vision, OCR, and multimodal"]
 
@@ -28,6 +31,23 @@ SECTIONS = ["Text, NLP, and LLM", "Speech and audio", "Vision, OCR, and multimod
 # announced but unreleased, described with no downloadable artifact, license-conflicted,
 # or not yet independently verifiable. See CONTRIBUTING.md.
 WATCHLIST = [
+    ("Til-Books",
+     "The published repository URL returned HTTP 401 on 2026-11-28. A current way to obtain "
+     "the book corpus could not be verified from the public TilQazyna listings.",
+     "https://huggingface.co/datasets/TilQazyna/Til-Books"),
+    ("KazEGA",
+     "The published repository URL returned HTTP 401 on 2026-11-28. A current way to obtain "
+     "the speech emotion, gender and age corpus could not be verified from the public author listing.",
+     "https://huggingface.co/datasets/kazega0/KazEGA"),
+    ("Kazakh-IFT",
+     "On 2026-11-28 the dataset card's metadata declared Apache-2.0 while its licensing "
+     "section specified CC BY-NC-SA 4.0 for the dataset. The distribution terms need clarification.",
+     "https://huggingface.co/datasets/nurkhan5l/kazakh-ift"),
+    ("KSC2 Structured",
+     "The derivative card's metadata declared Apache-2.0 on 2026-11-28 while its body specified "
+     "CC BY 4.0. The [upstream audio card](https://huggingface.co/datasets/issai/Kazakh_Speech_Corpus_2/"
+     "blob/cececbec1049f93f34a7421552500da01971ead8/README.md) declares MIT. The derivative terms need clarification.",
+     "https://huggingface.co/datasets/InflexionLab/ISSAI-KSC2-Structured/blob/382822cb56cacf194288cb205306c4f4cb829fa1/README.md"),
     ("Kazakh Text Corpus / Speech Corpus / AI Evaluation Benchmark Suite",
      "Announced in 2026 as more than 10B text tokens and over 10,000 speech hours (including "
      "1,000 manually transcribed \"gold standard\" hours) and a nine-dimension AI evaluation "
@@ -368,7 +388,36 @@ def build_section(datasets, section):
 
 def build_landscape(datasets):
     caption = "<sub>Cumulative Kazakh dataset releases over time, by section.</sub>"
-    return picture("Cumulative Kazakh dataset releases over time, by section", "dataset_growth") + "\n\n" + caption
+    open_rows = [d for d in datasets if d["access"] == "open"]
+    missing_license = sum(d["license"] == "Not reported" for d in open_rows)
+    coverage = (
+        f"Of {len(open_rows)} datasets listed with open access, {missing_license} "
+        "have no reported license. Check the source terms before reusing the data."
+    )
+    return "\n\n".join([
+        "[Search the dataset index](data/index.csv) by task, language, access, license, "
+        "or annotation origin. Each row includes its source and review date.",
+        coverage,
+        picture("Cumulative Kazakh dataset releases over time, by section", "dataset_growth"),
+        caption,
+    ])
+
+
+def build_index(datasets):
+    columns = [
+        "id", "name", "section", "tasks", "languages", "access", "license",
+        "kind", "origin", "derivative_of", "last_verified", "source", "description",
+    ]
+    output = io.StringIO(newline="")
+    writer = csv.DictWriter(output, fieldnames=columns, lineterminator="\n")
+    writer.writeheader()
+    for dataset in sorted(datasets, key=lambda d: d["id"]):
+        row = {key: dataset.get(key) for key in columns}
+        for key in ("tasks", "languages", "origin"):
+            row[key] = " | ".join(row[key] or [])
+        row["source"] = dataset["links"]["dataset"]
+        writer.writerow(row)
+    return output.getvalue()
 
 
 def build_abbreviations(datasets):
@@ -386,12 +435,12 @@ def build_badges(datasets):
         f'<img alt="GitHub Repo stars" '
         f'src="https://img.shields.io/github/stars/{REPO}?style=flat&color=eda100">'
     )
-    last_verified = max((d.get("last_verified") for d in datasets if d.get("last_verified")), default="2026-11-16")
+    last_verified = max((d.get("last_verified") for d in datasets if d.get("last_verified")), default="unknown")
     badge_verified = last_verified.replace("-", "--")
     badges = [
         ("Datasets", str(n), "2a78d6"),
         ("Open access", f"{open_pct}%25", "2ea44f"),
-        ("Last verified", badge_verified, "1baf7a"),
+        ("Latest entry check", badge_verified, "1baf7a"),
     ]
     parts = [stars] + [
         f'<img alt="{label}" src="https://img.shields.io/badge/{label.replace(" ", "_")}-{value}-{color}">'
@@ -444,10 +493,14 @@ def main():
 
     new_content = apply_blocks(base, datasets)
 
+    index = build_index(datasets)
     if check:
+        if not INDEX.exists() or INDEX.read_bytes() != index.encode("utf-8"):
+            print("STALE: data/index.csv needs regeneration. Run scripts/generate_readme.py.")
+            return 1
         current = README.read_text(encoding="utf-8") if README.exists() else ""
         if current == new_content:
-            print("OK: README.md is up to date.")
+            print("OK: README.md and data/index.csv are up to date.")
             return 0
         print("STALE: README.md does not match generated output. Run scripts/generate_readme.py.")
         print("".join(difflib.unified_diff(
@@ -458,6 +511,7 @@ def main():
         )))
         return 1
 
+    INDEX.write_bytes(index.encode("utf-8"))
     README.write_text(new_content, encoding="utf-8")
     print(f"Wrote {README}")
     return 0
