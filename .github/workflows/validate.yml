@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - "data/datasets.yaml"
+      - "data/index.csv"
       - "scripts/**"
       - "README.md"
       - "assets/**"
@@ -11,6 +12,7 @@ on:
     branches: [main]
     paths:
       - "data/datasets.yaml"
+      - "data/index.csv"
       - "scripts/**"
       - "README.md"
       - "assets/**"
@@ -31,7 +33,7 @@ jobs:
       - name: Validate data/datasets.yaml
         run: python scripts/validate_catalog.py
 
-      - name: Check README.md is generated from datasets.yaml
+      - name: Check the README and CSV index against datasets.yaml
         run: python scripts/generate_readme.py --check
 
       - name: Check assets/*.svg are generated from datasets.yaml

@@ -8,7 +8,7 @@ below.
 ## How the repository works
 
 `data/datasets.yaml` is the single source of truth. `README.md`'s tables, stats,
-and images are generated from it — never hand-edit a table row or a stat line
+images, and the searchable `data/index.csv` are generated from it — never hand-edit a table row or a stat line
 inside the `<!-- NAME:START -->` / `<!-- NAME:END -->` markers; your edit will be
 silently overwritten the next time someone runs the generator. Edit the YAML,
 then run:
@@ -41,7 +41,7 @@ PR if the committed README/assets don't match what the YAML generates.
 4. Fill in `data/datasets.yaml` using the schema below. **Never guess a missing
    fact.** Use `null` or the literal string `"Not reported"` instead of inventing a
    date, author, license, or number.
-5. Run the three commands above and commit the regenerated `README.md` and
+5. Run the three commands above and commit the regenerated `README.md`, `data/index.csv`, and
    `assets/*.svg` alongside your YAML change.
 
 ### What does NOT belong in the main catalog

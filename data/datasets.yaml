@@ -30,15 +30,18 @@ datasets:
     scale: {value: "23,000 total; 10,969 Kazakh", unit: questions, scope: null}
     storage: {value: 17.4, unit: MB, scope: null}
     access: open
-    license: CC-BY-NC-SA-4.0
+    license: CC-BY-NC-4.0
     kind: original
     origin: [native, human-annotated]
     links:
       dataset: https://huggingface.co/datasets/MBZUAI/KazMMLU
+      evidence: https://huggingface.co/datasets/MBZUAI/KazMMLU/blob/567b9e3fea223afc7d7ea98f7255c4c5b140f91a/README.md
       paper: https://arxiv.org/abs/2502.12829
+      paper_version: https://arxiv.org/html/2502.12829v2
     paper: {title: "KazMMLU: Evaluating Language Models on Kazakh, Russian, and Regional Knowledge of Kazakhstan", venue: arXiv, year: 2025}
     added_to_catalog: null
-    last_verified: "2026-08-19"
+    last_verified: "2026-11-28"
+    notes: "The dataset card declares CC-BY-NC-4.0. The CC-BY-NC-SA-4.0 notice on arXiv v2 applies to the paper. The pinned dataset revision contains no separate license file."
 
   - id: qorgau
     name: Qorgau
@@ -233,15 +236,17 @@ datasets:
     languages: [kk, ru]
     scale: {value: "3,098", unit: questions, scope: null}
     storage: {value: 9.9, unit: MB, scope: null}
-    access: gated
+    access: open
     license: CC-BY-NC-SA-4.0
     kind: original
     origin: [native, human-annotated]
     links:
       dataset: https://huggingface.co/datasets/raiym76/kazlawbench
+      sample: https://huggingface.co/datasets/raiym76/kazlawbench/resolve/eb2037b25184b7f8f35e4040227dd34806f21245/1-1_article_recall/dev.jsonl
     paper: {title: "KazLawBench", venue: "under review, NLPCC 2026", year: 2026}
     added_to_catalog: null
-    last_verified: "2026-08-19"
+    last_verified: "2026-11-28"
+    notes: "An anonymous request retrieved part of the published article-recall development split. The Hub reports no access gate."
 
   - id: zerde-qa-50k
     name: Zerde-QA-50K
@@ -665,37 +670,6 @@ datasets:
     added_to_catalog: "2026-08-19"
     last_verified: "2026-08-19"
 
-  - id: kazakh-ift
-    name: Kazakh-IFT
-    released: "2025-02"
-    authors:
-      - name: Nurkhan Laiyk
-      - name: Daniil Orel
-      - name: Rituraj Joshi
-      - name: Maiya Goloburda
-      - name: Yuxia Wang
-      - name: Preslav Nakov
-      - name: Fajri Koto
-    organization:
-      - name: MBZUAI
-        url: https://mbzuai.ac.ae/
-    description: Instruction-following dataset covering Kazakhstani governance, legal process, cultural practice, and public-service knowledge, LLM-generated with GPT-4o.
-    section: Text, NLP, and LLM
-    tasks: [Instruction tuning]
-    languages: [kk]
-    scale: {value: "~10,600 samples", unit: samples, scope: null}
-    storage: {value: 7.85, unit: MB, scope: null}
-    access: gated
-    license: CC-BY-NC-SA-4.0
-    kind: original
-    origin: [synthetic]
-    links:
-      dataset: https://huggingface.co/datasets/nurkhan5l/kazakh-ift
-      paper: https://arxiv.org/abs/2502.13647
-    paper: {title: "Instruction Tuning on Public Government and Cultural Data for Low-Resource Language: a Case Study in Kazakh", venue: arXiv, year: 2025}
-    added_to_catalog: "2026-08-19"
-    last_verified: "2026-08-19"
-
   - id: kaz-text-for-lm-normalized
     name: kaz-text-for-lm-normalized
     released: "Not reported"
@@ -851,22 +825,25 @@ datasets:
     organization:
       - name: Meta AI
         url: https://ai.meta.com/
-    description: Kazakh (kaz_Cyrl) sentences within FLORES-200, a 200-language many-to-many machine-translation evaluation benchmark of professionally translated Wikipedia sentences.
+    description: Professionally translated Kazakh Cyrillic sentences from FLORES-200. The original Meta archive is publicly downloadable. The Hugging Face release requires accepting its access terms.
     section: Text, NLP, and LLM
     tasks: [Machine translation]
     languages: [kk]
-    scale: {value: "3,001 sentences (dev + devtest)", unit: sentences, scope: "Kazakh config only"}
-    storage: {value: null, unit: null, scope: "Not reported"}
+    scale: {value: "2,009 public sentences (997 dev + 1,012 devtest)", unit: sentences, scope: "Kazakh subset; the test split is hidden"}
+    storage: {value: 0.49, unit: MB, scope: "489,004 uncompressed bytes for the two public Kazakh text files"}
     access: open
     license: CC-BY-SA-4.0
     kind: multilingual
     origin: [native, human-translated]
     links:
-      dataset: https://huggingface.co/datasets/facebook/flores
+      dataset: https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz
+      evidence: https://huggingface.co/api/datasets/facebook/flores/revision/71abf77d8b7beb5cfef59898d6b24d92ab7654fc
+      hub: https://huggingface.co/datasets/facebook/flores
       code: https://github.com/facebookresearch/flores/tree/main/flores200
     paper: {title: "No Language Left Behind: Scaling Human-Centered Machine Translation", venue: arXiv, year: 2022}
     added_to_catalog: "2026-08-19"
-    last_verified: "2026-08-19"
+    last_verified: "2026-11-28"
+    notes: "Counted the two Kazakh text files in the original archive. The published Kazakh splits contain 2,009 sentences. The 3,001 benchmark total includes a hidden test set."
 
   - id: wikiann-kazakh
     name: WikiANN Kazakh
@@ -1112,30 +1089,6 @@ datasets:
     paper: null
     added_to_catalog: "2026-08-20"
     last_verified: "2026-08-20"
-
-  - id: til-books
-    name: Til-Books
-    released: "2026-06"
-    authors: []
-    organization:
-      - name: Til-Qazyna
-        url: https://tilqazyna.kz/
-    description: Two-layer full-text book corpus with exact extraction/OCR and cleaned reading text for Kazakh language modelling.
-    section: Text, NLP, and LLM
-    tasks: [Language modelling / pretraining]
-    languages: [kk, ru, en]
-    scale: {value: "16,847 books; 13,194 Kazakh", unit: books, scope: null}
-    storage: {value: 2.02, unit: GB, scope: null}
-    access: gated
-    license: CC-BY-4.0
-    kind: original
-    origin: [mixed]
-    links:
-      dataset: https://huggingface.co/datasets/TilQazyna/Til-Books
-    paper: null
-    added_to_catalog: "2026-08-20"
-    last_verified: "2026-08-20"
-    notes: "Canonical book-family entry; source-specific Til-Books shards are excluded as constituent/duplicate packaging. Repo-detail API calls returned 401 during this pass (gated-tier restriction), but book count and storage were independently cross-checked against the TilQazyna organization's own repository listing."
 
   - id: til-parallel
     name: Til-Parallel
@@ -1526,15 +1479,17 @@ datasets:
     languages: [kk]
     scale: {value: "13,463,018 documents", unit: documents, scope: null}
     storage: {value: 32.3, unit: GB, scope: null}
-    access: open
+    access: gated
     license: Apache-2.0
     kind: original
     origin: [web-crawl, mixed]
     links:
       dataset: https://huggingface.co/datasets/stukenov/sozkz-corpus-clean-v3
+      evidence: https://huggingface.co/api/datasets/stukenov/sozkz-corpus-clean-v3/revision/29f73747fdcc956380e4b7b6d9532461f2514c94
     paper: null
     added_to_catalog: "2026-09-08"
-    last_verified: "2026-10-04"
+    last_verified: "2026-11-28"
+    notes: "The Hub reports manual approval. An anonymous request for the first Parquet shard returned HTTP 401. The scale counts the train split in the published metadata."
 
   - id: kk-corpus-v1
     name: Kazakh Corpus v1
@@ -1549,16 +1504,19 @@ datasets:
     languages: [kk]
     scale: {value: "8,664,472 documents", unit: documents, scope: null}
     storage: {value: 17.2, unit: GB, scope: null}
-    access: open
+    access: gated
     license: Apache-2.0
     kind: derivative
     origin: [web-crawl, mixed]
     derivative_of: sozkz-corpus-clean-v3
     links:
       dataset: https://huggingface.co/datasets/salyamq/kk-corpus-v1
+      code: https://github.com/salyamq/kaz-datasets/tree/main/kk_corpus_v1
+      evidence: https://huggingface.co/api/datasets/salyamq/kk-corpus-v1/revision/fd9b8dfdaee1f921ae2b3377e96b56fc81b04392
     paper: null
     added_to_catalog: "2026-09-08"
-    last_verified: "2026-10-04"
+    last_verified: "2026-11-28"
+    notes: "The Hub reports automatic gating. An anonymous request for a training shard returned HTTP 401. The author’s GitHub repository provides preparation code."
 
   - id: kazakh-child-speech
     name: Kazakh-Russian Child-Directed Language Corpus
@@ -1568,21 +1526,23 @@ datasets:
       - name: Achille Fusco
       - name: Cristiano Chesi
     organization: []
-    description: Bilingual corpus combining narrative texts (fairy tales, children's literature, educational texts) and child-adult dialogue transcripts in Kazakh and Russian for language acquisition and low-resource NLP research.
+    description: Kazakh and Russian child-directed narrative texts with additional child–adult dialogue transcripts in Russian. The source card directs users to check individual source terms before redistribution or commercial use.
     section: Text, NLP, and LLM
     tasks: [Language modelling / pretraining]
     languages: [kk, ru]
-    scale: {value: "Not reported", unit: null, scope: null}
+    scale: {value: "≈1,655 Kazakh and ≈1,988 Russian documents", unit: documents, scope: "dataset card estimates"}
     storage: {value: 31.6, unit: MB, scope: null}
     access: open
-    license: "Not reported"
+    license: "other (original source terms apply)"
     kind: original
     origin: [native, human-annotated]
     links:
       dataset: https://huggingface.co/datasets/esimijoq/Kazakh-Russian-Child-Directed-Speech-Corpus
+      evidence: https://huggingface.co/datasets/esimijoq/Kazakh-Russian-Child-Directed-Speech-Corpus/blob/274e41f90eabf25051bdee2c70e0b8b10babb27a/README.md#data-sources
     paper: {title: "A Kazakh-Russian Corpus of Child-Directed Language for Low-Resource Languages", venue: "International Conference LAnguage TEchnologies for Low-resource Languages", year: 2026}
     added_to_catalog: "2026-10-04"
-    last_verified: "2026-10-04"
+    last_verified: "2026-11-28"
+    notes: "Recorded the source-specific reuse terms, document counts by language and the language of the dialogue transcripts from the pinned card."
 
   - id: kazakhlawcorpus-clean
     name: KazakhLawCorpus-clean
@@ -2149,29 +2109,6 @@ datasets:
     added_to_catalog: null
     last_verified: "2026-08-19"
 
-  - id: kazega
-    name: KazEGA
-    released: "2026-05"
-    authors:
-      - name: kazega0
-    organization: []
-    description: Kazakh speech corpus for paralinguistic classification, annotated for emotion (7 classes), gender, and age group; source audio extracted from YouTube.
-    section: Speech and audio
-    tasks: [Emotion / paralinguistic classification]
-    languages: [kk]
-    scale: {value: "96,582 utterances", unit: utterances, scope: null}
-    storage: {value: 38.1, unit: GB, scope: null}
-    access: gated
-    license: CC-BY-NC-4.0
-    kind: original
-    origin: [web-crawl, mixed]
-    links:
-      dataset: https://huggingface.co/datasets/kazega0/KazEGA
-    paper: null
-    added_to_catalog: null
-    last_verified: "2026-08-19"
-    notes: "Access corrected to gated: research-use agreement plus YouTube-ToS-restricted source audio; previously unmarked."
-
   - id: ksc2
     name: Kazakh Speech Corpus 2 (KSC2)
     released: "2022-09"
@@ -2362,24 +2299,26 @@ datasets:
       - name: Huseyin Atakan Varol
     organization:
       - name: IS2AI
-    description: Kazakh speech-command recognition dataset built via synthetic TTS generation and speech-corpus scraping, with data augmentation.
+    description: Recordings of 119 speakers saying 35 Kazakh commands. The published archive contains 3,623 WAV files sampled at 16 kHz.
     section: Speech and audio
     tasks: [Keyword spotting]
     languages: [kk]
-    scale: {value: "≈1 h; 3,623 utterances", unit: mixed, scope: null}
-    storage: {value: 267.3, unit: MB, scope: null}
+    scale: {value: "3,623 utterances from 119 speakers", unit: utterances, scope: "35 commands"}
+    storage: {value: 75.45, unit: MB, scope: "75,445,212 bytes in the published data.zip"}
     access: open
-    license: Apache-2.0
+    license: MIT
     kind: original
-    origin: [synthetic, native]
+    origin: [native]
     links:
       dataset: https://huggingface.co/datasets/issai/kazakh-speech-commands
+      code_license: https://github.com/IS2AI/Kazakh-Speech-Commands-Dataset/blob/b725021248a14763b10070390b74941a952e1838/LICENSE
+      evidence: https://huggingface.co/datasets/issai/kazakh-speech-commands/blob/8efc3b804520cecdcc38e5bc935f0575c7c25517/README.md
       code: https://github.com/IS2AI/Kazakh-Speech-Commands-Dataset
       paper: https://ieeexplore.ieee.org/document/10601292
     paper: {title: "Kazakh Speech Commands", venue: IEEE, year: 2024}
     added_to_catalog: null
-    last_verified: "2026-08-19"
-    notes: "Release date corrected to 2023-04 (verified GitHub repo created_at) from a previously listed 2022-05."
+    last_verified: "2026-11-28"
+    notes: "The Hub labels the recorded speech dataset MIT. The companion GitHub repository publishes Apache-2.0 code and examples for its synthetic and scraped training method. The Hub archive contains 3,623 WAV files."
 
   - id: kazakhtts2
     name: KazakhTTS2
@@ -2595,30 +2534,6 @@ datasets:
     added_to_catalog: "2026-08-21"
     last_verified: "2026-08-21"
 
-  - id: ksc2-structured
-    name: KSC2 Structured
-    released: "2025-12"
-    authors:
-      - name: Inflexion Lab
-        url: https://huggingface.co/InflexionLab
-    organization: []
-    description: Syntactically enhanced derivative of ISSAI KSC2 with full capitalization, punctuation, and grammatical formatting restored using Gemma 27B while preserving strict audio alignment.
-    section: Speech and audio
-    tasks: [Automatic speech recognition (ASR)]
-    languages: [kk]
-    scale: {value: "≈1,200 hours", unit: hours, scope: null}
-    storage: {value: 76.8, unit: GB, scope: null}
-    access: open
-    license: CC-BY-4.0
-    kind: derivative
-    derivative_of: ksc2
-    origin: [synthetic]
-    links:
-      dataset: https://huggingface.co/datasets/InflexionLab/ISSAI-KSC2-Structured
-    paper: null
-    added_to_catalog: "2026-11-04"
-    last_verified: "2026-11-04"
-
   - id: kazakh-codeswitch-asr
     name: Kazakh Code-Switching ASR Benchmark
     released: "2026-07"
@@ -2797,12 +2712,12 @@ datasets:
     authors:
       - name: Rakhat Zhumabek
     organization: []
-    description: Synthetic OCR dataset for printed Kazakh Cyrillic text, adding a 70k "hard" tier (degraded print, shadows, perspective warp) and 12k multi-line document pages on top of the original clean crops.
+    description: Synthetic Kazakh printed OCR. The clean tier contains all 200,000 word and line images from Darmm v1. The hard tier adds 70,000 degraded crops and the page tier adds 12,000 multiline pages.
     section: Vision, OCR, and multimodal
     tasks: [OCR]
     languages: [kk]
-    scale: {value: "284,000 images", unit: images, scope: null}
-    storage: {value: 11.01, unit: GB, scope: null}
+    scale: {value: "282,000 images", unit: images, scope: "267,000 train, 10,500 validation, 4,500 test"}
+    storage: {value: 11.82, unit: GB, scope: "11,822,276,959 bytes of Parquet files"}
     access: open
     license: Apache-2.0
     kind: derivative
@@ -2810,9 +2725,12 @@ datasets:
     derivative_of: darmm-ocr-kazakh
     links:
       dataset: https://huggingface.co/datasets/Darmm/darmm-ocr-kazakh-v2
+      evidence: https://huggingface.co/datasets/Darmm/darmm-ocr-kazakh-v2/blob/f5a33769714977649657de7a7f649dbb6a596558/README.md
+      split_sizes: https://datasets-server.huggingface.co/size?dataset=Darmm%2Fdarmm-ocr-kazakh-v2
     paper: null
     added_to_catalog: "2026-10-04"
-    last_verified: "2026-10-04"
+    last_verified: "2026-11-28"
+    notes: "The published Parquet splits agree with the card metadata. The approximate split table in the card body overstates validation size. All v1 images are already included."
 
   - id: turkicocr-cyrillic
     name: TurkicOCR-Cyrillic
@@ -2820,7 +2738,7 @@ datasets:
     authors:
       - name: Alen Issayev
     organization: []
-    description: Synthetic Turkic-Cyrillic OCR dataset spanning Kazakh, Kyrgyz, Kazakh-Russian, and Kyrgyz-Russian text and layouts.
+    description: Synthetic document OCR and layout data for Kazakh, Kyrgyz and mixed Russian text. The 25,000-page tiny and 50,000-page medium configurations are nested within the same 100,000-page large configuration.
     section: Vision, OCR, and multimodal
     tasks: [OCR, Layout analysis / document understanding]
     languages: [kk, ky, ru]
@@ -2832,10 +2750,11 @@ datasets:
     origin: [synthetic]
     links:
       dataset: https://huggingface.co/datasets/alenisaw/turkicocr-cyrillic
+      evidence: https://huggingface.co/datasets/alenisaw/turkicocr-cyrillic/blob/994897927b663ef1ca2afaf2ac8f1e013c6321d5/README.md#configs
       paper: https://doi.org/10.1007/978-3-032-41546-2_22
     added_to_catalog: null
-    last_verified: "2026-08-19"
-    notes: "Recently corrected and verified by the dataset's own maintainer (2026-08 commit); metadata preserved as-is per audit policy."
+    last_verified: "2026-11-28"
+    notes: "The configuration table confirms the nested views reported in the August audit. The 175,000 index rows refer to 100,000 distinct generated pages."
 
   - id: kazakhocr
     name: KazakhOCR
@@ -3142,23 +3061,25 @@ datasets:
       - name: Omar Polat
         url: https://huggingface.co/Omar-2002
     organization: []
-    description: Test-only full-page OCR benchmark of 1,579 real Kazakh (and bilingual Russian/English) document images comprising 150 handwritten pages (notebooks, essays, notes) and 1,429 printed or digital documents.
+    description: Test-only Kazakh full-page OCR. A vision-language model drafted transcriptions for all 1,579 pages. The 150 handwritten references received human review or correction. The 1,429 printed/digital references have no human verification. Third-party images are shared for non-commercial research evaluation.
     section: Vision, OCR, and multimodal
     tasks: [OCR, Handwriting recognition]
-    languages: [kk, ru]
+    languages: [kk, ru, en]
     scale: {value: "1,579 pages", unit: pages, scope: "150 handwritten + 1,429 non-handwritten"}
     storage: {value: 439.7, unit: MB, scope: "Images + CSV"}
     access: open
-    license: CC-BY-4.0
+    license: "CC-BY-4.0 (annotations, benchmark selection and card only); third-party images for non-commercial research evaluation"
     kind: benchmark
-    origin: [human-annotated]
+    origin: [mixed, human-annotated]
     links:
       dataset: https://huggingface.co/datasets/Omar-2002/kz_benchmark_data
+      evidence: https://huggingface.co/datasets/Omar-2002/kz_benchmark_data/blob/3f48277f0f90d27e6360619d4b0e3aad50610c2b/README.md#source-data
+      image_terms: https://huggingface.co/datasets/Omar-2002/kz_benchmark_data/blob/3f48277f0f90d27e6360619d4b0e3aad50610c2b/README.md#licensing
     paper: null
     derivative_of: null
     added_to_catalog: "2026-11-26"
-    last_verified: "2026-11-26"
-    notes: "Annotations under CC-BY-4.0; web-collected page images shared for non-commercial research evaluation."
+    last_verified: "2026-11-28"
+    notes: "Handwritten pages 1–30 were corrected by hand. Pages 31–150 received human review after model transcription or revision. Printed/digital references are model-generated and unverified. The card limits image reuse separately from its annotation license."
 
   - id: kazakh-printed-ocr-dataset
     name: Kazakh Printed OCR Dataset
@@ -3199,12 +3120,14 @@ datasets:
     scale: {value: "1,997 questions", unit: questions, scope: "1,527 CompMath-MCQ + 216 PhysLogic + 254 AQuA-RAT"}
     storage: {value: 46.27, unit: GB, scope: Parquet}
     access: open
-    license: "Not reported"
+    license: "Source-specific (no blanket license)"
     kind: translation
-    origin: [synthetic]
+    origin: [machine-translated, synthetic]
     links:
       dataset: https://huggingface.co/datasets/ISSAI-data-contamination/Modality-Project-Combined-Benchmarks
+      evidence: https://huggingface.co/datasets/ISSAI-data-contamination/Modality-Project-Combined-Benchmarks/blob/0c636965508850ba9ed5b8e420fcccc4f35ffa78/README.md
     paper: null
     derivative_of: null
     added_to_catalog: "2026-11-26"
-    last_verified: "2026-11-26"
+    last_verified: "2026-11-28"
+    notes: "The combined release pairs machine translations with generated media. The card retains upstream terms and supplies pinned versions for its eight input publications."
