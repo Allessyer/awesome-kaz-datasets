@@ -2559,6 +2559,65 @@ datasets:
     added_to_catalog: "2026-11-04"
     last_verified: "2026-11-04"
 
+  - id: aralas
+    name: "Aralas: Spontaneous Kazakh Code-Switching Speech Corpus"
+    released: "2026-12"
+    authors:
+      - name: Dias Ilyas
+        url: https://huggingface.co/diaslmb
+    organization:
+      - name: InflexionLab
+        url: https://huggingface.co/InflexionLab
+    description: Spontaneous Kazakh speech with Kazakh-Russian-English code-switching, with word-level morphological types (including intra-word mixes such as a Russian or English root with a Kazakh suffix) and window-level code-switching types (intra-sentential, inter-sentential, intra-word).
+    section: Speech and audio
+    tasks: [Automatic speech recognition (ASR)]
+    languages: [kk, ru, en]
+    scale: {value: "160.30 h", unit: hours, scope: null}
+    storage: {value: 10.83, unit: GB, scope: Parquet (FLAC 16 kHz)}
+    access: open
+    license: CC-BY-4.0
+    kind: original
+    origin: [human-annotated, mixed]
+    links:
+      dataset: https://huggingface.co/datasets/InflexionLab/Aralas
+    paper: null
+    derivative_of: null
+    added_to_catalog: "2026-12-18"
+    last_verified: "2026-12-18"
+
+  - id: kazmedspeech
+    name: KazMedSpeech
+    released: "2026-10"
+    authors:
+      - name: Raushan Baisalova
+      - name: Batyr Arystanbekov
+      - name: Rakhat Meiramov
+      - name: Abdumanap Baisalov
+      - name: Huseyin Atakan Varol
+      - name: Helen Chen
+    organization:
+      - name: University of Waterloo
+        url: https://uwaterloo.ca/
+      - name: ISSAI, Nazarbayev University
+        url: https://issai.nu.edu.kz/
+    description: Kazakh medical speech corpus with Kazakh-Russian code-switching, combining physician-corrected transcripts of Kazakh medical TV and YouTube programmes (human-verified dev/test, medical term and specialty labels) with a synthetic subset of drug-name sentences rendered by TTS.
+    section: Speech and audio
+    tasks: [Automatic speech recognition (ASR)]
+    languages: [kk, ru]
+    scale: {value: "≈172.7 h; 70,321 clips", unit: mixed, scope: "recorded 138.4 h (33,255 clips); synthetic 34.3 h (37,066 clips)"}
+    storage: {value: 21.6, unit: GB, scope: Parquet}
+    access: open
+    license: CC-BY-4.0
+    kind: original
+    origin: [web-crawl, human-annotated, synthetic]
+    links:
+      dataset: https://huggingface.co/datasets/NU-UWaterloo-MedAI/KazMedSpeech
+      code: https://github.com/NU-UWaterloo-MedAI/KazMedSpeech
+    paper: null
+    derivative_of: null
+    added_to_catalog: "2026-12-18"
+    last_verified: "2026-12-18"
+
   - id: tynda-synth-kk-ru
     name: Tynda-Synth-kk-ru
     released: "2026-11"
