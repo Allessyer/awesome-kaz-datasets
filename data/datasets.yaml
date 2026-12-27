@@ -993,6 +993,44 @@ datasets:
     last_verified: "2026-08-20"
     notes: "Canonical OSCAR-family entry for this catalog pass. Row count and Parquet size independently confirmed via the Hugging Face Datasets Server size API; global mOSCAR repository size is intentionally not reported as Kazakh-only storage."
 
+  - id: belebele-kazakh
+    name: Belebele Kazakh
+    released: "2023-09"
+    authors:
+      - name: Lucas Bandarkar
+      - name: Davis Liang
+      - name: Benjamin Muller
+      - name: Mikel Artetxe
+      - name: Satya Narayan Shukla
+      - name: Donald Husa
+      - name: Naman Goyal
+      - name: Abhinandan Krishnan
+      - name: Luke Zettlemoyer
+      - name: Madian Khabsa
+    organization:
+      - name: Meta AI
+    description: Kazakh Cyrillic reading comprehension with four answer choices per question, aligned across 122 language variants.
+    section: Text, NLP, and LLM
+    tasks: [Multiple-choice QA]
+    languages: [kk]
+    scale: {value: "900 questions on 488 passages", unit: questions, scope: "kaz_Cyrl test split"}
+    storage: {value: 3.37, unit: MB, scope: "kaz_Cyrl.jsonl, 3,367,021 bytes"}
+    access: open
+    license: CC-BY-SA-4.0
+    kind: multilingual
+    derivative_of: flores200-kazakh
+    origin: [human-annotated, human-translated]
+    links:
+      dataset: https://huggingface.co/datasets/facebook/belebele
+      evidence: https://huggingface.co/datasets/facebook/belebele/resolve/c8e56b6fb6e58e7000e648ffb8828375ac7c059b/data/kaz_Cyrl.jsonl
+      code: https://github.com/facebookresearch/belebele
+      paper: https://aclanthology.org/2024.acl-long.44/
+      doi: https://doi.org/10.18653/v1/2024.acl-long.44
+    paper: {title: "The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants", venue: ACL, year: 2024}
+    added_to_catalog: "2026-12-27"
+    last_verified: "2026-12-27"
+    notes: "The standalone text split uses FLORES-200 passages. Counts and file size verified directly from the public JSONL. It matches the September 2023 file at revision b2728cc5a2ae97a83079006385260eb5d8f66f03. The separately listed Belebele-FLEURS entry covers spoken QA."
+
   - id: sib200-kazakh
     name: SIB-200 Kazakh
     released: "2023-09"
