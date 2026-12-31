@@ -13,6 +13,29 @@ datasets:
   # Text, NLP, and LLM
   # ---------------------------------------------------------------------
 
+  - id: kazakh-direction
+    name: Kazakh Direction
+    released: "2026-12"
+    organization:
+      - name: Talentless Studio
+    section: Text, NLP, and LLM
+    description: Synthetic Kazakh travel queries test whether a retriever distinguishes origins from destinations when case endings, field order or punctuation change.
+    tasks: [Retrieval / RAG]
+    languages: [kk]
+    scale: {value: "292 colon, 292 roles, 128 fields, 576 cases", unit: records, scope: "four test splits with overlapping examples"}
+    storage: {value: 637168, unit: bytes, scope: "four challenge JSONL files"}
+    access: open
+    license: "Not reported"
+    kind: benchmark
+    origin: [synthetic]
+    links:
+      dataset: https://huggingface.co/datasets/talentlesssghoul/kazakh-direction
+      evidence: https://huggingface.co/datasets/talentlesssghoul/kazakh-direction/resolve/0f8ad94f24bc5c8f86e036d650bd64ea4ab2399f/challenge/colon.jsonl
+      code: https://github.com/talentlesssghoul/kazakh-direction
+    added_to_catalog: "2026-12-31"
+    last_verified: "2026-12-31"
+    notes: "Colon and roles reuse the same 292 document pairs. The study grants no new license. The Unicode license covers the CLDR place names. No independent native-speaker validation."
+
   - id: kazmmlu
     name: KazMMLU
     released: "2025-01"
