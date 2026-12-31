@@ -1031,6 +1031,30 @@ datasets:
     last_verified: "2026-12-27"
     notes: "The standalone text split uses FLORES-200 passages. Counts and file size verified directly from the public JSONL. It matches the September 2023 file at revision b2728cc5a2ae97a83079006385260eb5d8f66f03. The separately listed Belebele-FLEURS entry covers spoken QA."
 
+  - id: kazakh-token-cost
+    name: Kazakh Token Cost
+    released: "2026-12"
+    organization:
+      - name: Talentless Studio
+    section: Text, NLP, and LLM
+    description: Per-passage token counts for 18 tokenizers on aligned Kazakh, Russian and English Belebele passages allow comparisons of context budgets across languages.
+    tasks: [Tokenization]
+    languages: [kk, ru, en]
+    scale: {value: "8,784 rows", unit: measurements, scope: "488 aligned passages × 18 tokenizers"}
+    storage: {value: 934976, unit: bytes, scope: "passages.csv and summary.csv"}
+    access: open
+    license: CC-BY-SA-4.0
+    kind: derivative
+    derivative_of: belebele-kazakh
+    origin: [human-translated]
+    links:
+      dataset: https://huggingface.co/datasets/talentlesssghoul/kazakh-token-cost
+      evidence: https://huggingface.co/datasets/talentlesssghoul/kazakh-token-cost/resolve/da18341db4544bbe0e46c5a4a944b979bb505ec7/data/passages.csv
+      code: https://github.com/talentlesssghoul/kazakh-llm-lab
+    added_to_catalog: "2026-12-31"
+    last_verified: "2026-12-31"
+    notes: "The kk column gives Kazakh counts. Rows link to the source passages and contain no text or token IDs. The summary records tokenizer revisions and checksums."
+
   - id: sib200-kazakh
     name: SIB-200 Kazakh
     released: "2023-09"
